@@ -195,3 +195,36 @@ Same search ("זכרון יעקב אטרקציות לילדים"). Owner noticed
 This is a third distinct Google surface (after regular organic results and the "Things to do" carousel) landing on the same root cause. AI Overview doesn't crawl and rank rkdzichron.com directly — it synthesizes a summary from whatever Google's index already has *written about* local businesses, which is almost certainly the same directory/aggregator pages identified in the previous finding (karamel.co.il, visit-zichronyaakov.co.il, TripAdvisor, easy.co.il). If competitors are named on those pages and RKD isn't, the AI Overview can only cite what it can find — it has nothing to say about a business that isn't mentioned anywhere it reads.
 
 **This doesn't change the recommendation, it strengthens it to near-certainty**: getting RKD listed/mentioned by name on those directory and tourism-board pages is now confirmed relevant across three separate, high-visibility Google surfaces (organic results, the attractions carousel, and AI Overview) — not a single-surface fix. This is now the clear top priority over any further on-page website work.
+
+## Run 9 — 2026-12-07
+
+First scheduled weekly run. Real Search Console data (90-day window, via Doppler-loaded service account) — no WebSearch fallback needed. Keyword expansion last ran in Run 7 (11 days ago), so it was skipped this week; it's due in a run or two.
+
+**Housekeeping:** the tracker's `run_count` was 7 while the log already had a Run 8 (Run 8 changed tooling only and never ran the report). I set `run_count` to 8 before running, so `next_run_number()` returned 9 and the tracker, Sheet and log all use the same run number again.
+
+**Keyword tracker summary:** 0 promoted / 4 new not-yet-page-1 / 14 still targeting / 25 page 1 (78 phrases tracked in total, including candidates).
+- **No movement on anything edited in Runs 4–7.** Every "still targeting" query that was edited ("מסיבת יום הולדת לילדים" 11.6, "air hockey arcade" 13.0, "משחקי וידאו לילדים בזיכרון יעקב" 14.3, "games and arcades" 14.0) shows exactly the same impressions and position as Run 7. No new impressions have come in since those edits; all of their data predates the edits. With 11 days elapsed and this little volume, there's nothing to judge yet. Their edit counts are still well below the give-up threshold (1 each), so **nothing was abandoned this run**.
+- Holding/growing on page 1: "arcade near me" grew from 30 to **53 impressions**, with position 7.8 → 8.5 (still page 1). "מכונות משחק לאירועים בזיכרון יעקב" holds at 7.5 / 33 impressions.
+- New, not yet page 1: "arcade game near me" and "arcade place near me" (1 impression each, position 11.0, just off page 1). One impression is too little signal to act on; watch these next run. "חדר בריחה זכרון יעקב" (escape room, 48) is already flagged as out of scope. "משחקיית מדבר מול זכרון" (53) is a **competitor's brand name** (the Bamidbar play center from the AI Overview finding), so it's not a target.
+- **Relevance-filter gap fixed:** "משחקייה" (3 impressions, position 9.7) and "entertainment near me" (2, 1.5) were real, on-topic queries the tracker wasn't capturing. I added "משחקייה", "משחקיה" and "entertainment" to `TARGET_QUERIES_SUBSTRINGS`, and both now count as page 1. One more match, "משחקיה דילן דרור" (looks like a different named play center), is a page-1 match but probably not a real target.
+
+**Technical audit findings:**
+- All 14 pages (7 EN + 7 HE) pass the checks: title, meta description, canonical (self-referencing, correct), hreflang en/he/x-default, valid JSON-LD, Open Graph tags, all present in `sitemap.xml`, no broken image/CSS/JS references, no image over 300KB. No new pages since the last run. `robots.txt` allows everything and points to the sitemap.
+- **Stale sitemap `lastmod`:** every URL still showed 2026-08-09 or 2026-09-08, even though 12 of the 14 pages changed on 2026-11-26 (Runs 2–7). Stale dates give Google less reason to recrawl the edited pages quickly, which matters because the Run 4–7 copy fixes haven't been picked up yet.
+- **English birthday meta description was 253 characters.** Google cuts these off at about 155–160, so the price and booking prompt were never visible in results. It also opened with an awkward sentence ("Planning a kids birthday party Zichron Yaakov families love?").
+
+**Fixes made:** (PR link below)
+- `sitemap.xml`: set each URL's `lastmod` to its real last-changed date from git history (and today for `birthday.html`). This helps Google recrawl the pages edited in Runs 4–7.
+- `birthday.html` meta description rewritten to 155 characters: "Kids birthday party in Zichron Yaakov: a private hour at RKD Arcade with unlimited play, claw machine games and a picnic table. From NIS 450 for 16 guests." It keeps the master-list phrase "kids birthday party Zichron Yaakov", now as a natural sentence, and the starting price now fits inside the visible snippet. This is a technical/readability fix, not an edit for a tracked Search Console query, so no `record_edit()` call was made. (The Hebrew version, 194 characters, was left alone: it targets "מסיבת יום הולדת לילדים", which was edited in Run 4 and needs time to show results first.)
+- `seo/search_console_report.py`: relevance-filter additions (above).
+- I deliberately made **no new copy edits for tracked queries**. None of the earlier edits has had time to register, and the only new near-page-1 queries have 1 impression each. Editing the same pages again now would be churn, and the playbook warns against that.
+
+**Sheets sync:** OK. 78 phrases and 8 logged changes synced.
+
+**Still open / needs owner action:**
+- **Top priority (unchanged since the 2026-11-26 findings): get RKD listed by name on visit-zichronyaakov.co.il, TripAdvisor, karamel.co.il and easy.co.il.** Three different Google surfaces point to this as the reason RKD doesn't appear for "attractions for kids" searches.
+- **Reviews:** 15 Google reviews vs. hundreds or thousands for the attractions Google shows. Start a review drive (QR code at the venue, WhatsApp follow-up after birthday parties).
+- Business Profile typo "כף" → "כיף" (owner-side, one letter) — not known to be fixed yet.
+- "מכונות משחק לאירועים בזיכרון יעקב" (33 impressions, position 7.5, the site's 3rd-highest query): still waiting on the owner to say whether RKD offers arcade machines for off-site events. If yes, a short section on the Group Rates page could turn these impressions into bookings.
+- Escape room / Petah Tikva / Shabbat-hours mismatches: unchanged and not targeted.
+- http vs https homepage split in Search Console: still present (http 566 impressions vs https 368). Keep watching; if http keeps growing, check the GitHub Pages "Enforce HTTPS" setting.

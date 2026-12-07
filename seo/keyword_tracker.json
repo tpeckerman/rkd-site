@@ -65,8 +65,27 @@
       "run": 7
     }
   ],
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-07",
   "queries": {
+    "adults fun activities near me": {
+      "best_position": 1,
+      "current_impressions": 1,
+      "current_position": 1,
+      "first_position": 1,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
+        }
+      ],
+      "language": "en",
+      "last_checked": "2026-12-07",
+      "promoted_date": "2026-12-07",
+      "status": "page1"
+    },
     "air hockey arcade": {
       "best_position": 13,
       "current_impressions": 2,
@@ -85,17 +104,23 @@
           "impressions": 2,
           "position": 13,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 2,
+          "position": 13,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
     "arcade": {
       "best_position": 4.476190476190476,
-      "current_impressions": 21,
-      "current_position": 4.476190476190476,
+      "current_impressions": 16,
+      "current_position": 5,
       "first_position": 4.476190476190476,
       "first_seen": "2026-11-26",
       "history": [
@@ -104,10 +129,16 @@
           "impressions": 21,
           "position": 4.476190476190476,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 16,
+          "position": 5,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -123,12 +154,37 @@
           "impressions": 1,
           "position": 8,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 8,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
+    },
+    "arcade game near me": {
+      "best_position": 11,
+      "current_impressions": 1,
+      "current_position": 11,
+      "first_position": 11,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 11,
+          "run": 9
+        }
+      ],
+      "language": "en",
+      "last_checked": "2026-12-07",
+      "promoted_date": null,
+      "status": "targeting"
     },
     "arcade games near me": {
       "best_position": 43,
@@ -142,10 +198,16 @@
           "impressions": 3,
           "position": 43,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 3,
+          "position": 43,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -161,10 +223,16 @@
           "impressions": 1,
           "position": 10,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 10,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -180,17 +248,23 @@
           "impressions": 1,
           "position": 4,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 4,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
     "arcade machine": {
-      "best_position": 9.333333333333334,
-      "current_impressions": 3,
-      "current_position": 9.333333333333334,
+      "best_position": 8.8,
+      "current_impressions": 5,
+      "current_position": 8.8,
       "first_position": 9.333333333333334,
       "first_seen": "2026-11-26",
       "history": [
@@ -199,17 +273,23 @@
           "impressions": 3,
           "position": 9.333333333333334,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 5,
+          "position": 8.8,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
     "arcade near me": {
       "best_position": 7.766666666666667,
-      "current_impressions": 30,
-      "current_position": 7.766666666666667,
+      "current_impressions": 53,
+      "current_position": 8.471698113207548,
       "first_position": 7.766666666666667,
       "first_seen": "2026-11-26",
       "history": [
@@ -218,12 +298,37 @@
           "impressions": 30,
           "position": 7.766666666666667,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 53,
+          "position": 8.471698113207548,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
+    },
+    "arcade place near me": {
+      "best_position": 11,
+      "current_impressions": 1,
+      "current_position": 11,
+      "first_position": 11,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 11,
+          "run": 9
+        }
+      ],
+      "language": "en",
+      "last_checked": "2026-12-07",
+      "promoted_date": null,
+      "status": "targeting"
     },
     "arcades in israel": {
       "best_position": 43,
@@ -237,10 +342,16 @@
           "impressions": 1,
           "position": 43,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 43,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -256,10 +367,16 @@
           "impressions": 3,
           "position": 3.6666666666666665,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 3,
+          "position": 3.6666666666666665,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -275,10 +392,16 @@
           "impressions": 1,
           "position": 1,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -290,6 +413,25 @@
       "language": "en",
       "source": "autocomplete_expansion",
       "status": "candidate"
+    },
+    "entertainment near me": {
+      "best_position": 1.5,
+      "current_impressions": 2,
+      "current_position": 1.5,
+      "first_position": 1.5,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 2,
+          "position": 1.5,
+          "run": 9
+        }
+      ],
+      "language": "en",
+      "last_checked": "2026-12-07",
+      "promoted_date": "2026-12-07",
+      "status": "page1"
     },
     "fun activities to do": {
       "best_position": 1,
@@ -303,10 +445,16 @@
           "impressions": 1,
           "position": 1,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -327,6 +475,25 @@
       "language": "en",
       "last_checked": "2026-11-26",
       "promoted_date": "2026-11-26",
+      "status": "page1"
+    },
+    "fun house": {
+      "best_position": 1,
+      "current_impressions": 1,
+      "current_position": 1,
+      "first_position": 1,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
+        }
+      ],
+      "language": "en",
+      "last_checked": "2026-12-07",
+      "promoted_date": "2026-12-07",
       "status": "page1"
     },
     "fun things to do in zichron yaakov": {
@@ -350,10 +517,16 @@
           "impressions": 1,
           "position": 14,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 14,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -428,10 +601,16 @@
           "impressions": 1,
           "position": 2,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 2,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -447,10 +626,16 @@
           "impressions": 1,
           "position": 7,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 7,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -466,10 +651,16 @@
           "impressions": 1,
           "position": 10,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 10,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -504,10 +695,16 @@
           "impressions": 1,
           "position": 3,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 3,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -559,10 +756,16 @@
           "impressions": 1,
           "position": 12,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 12,
+          "run": 9
         }
       ],
       "language": "en",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -605,8 +808,8 @@
     },
     "אטרקציות בזכרון יעקב": {
       "best_position": 1.5,
-      "current_impressions": 2,
-      "current_position": 1.5,
+      "current_impressions": 1,
+      "current_position": 2,
       "first_position": 1.5,
       "first_seen": "2026-11-26",
       "history": [
@@ -615,10 +818,16 @@
           "impressions": 2,
           "position": 1.5,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 2,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -661,10 +870,16 @@
           "impressions": 1,
           "position": 54,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 54,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -698,10 +913,16 @@
           "impressions": 1,
           "position": 1,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -753,7 +974,7 @@
     },
     "זכרון יעקב אטרקציות": {
       "best_position": 1,
-      "current_impressions": 3,
+      "current_impressions": 2,
       "current_position": 1,
       "first_position": 1,
       "first_seen": "2026-11-26",
@@ -763,10 +984,16 @@
           "impressions": 3,
           "position": 1,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 2,
+          "position": 1,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -782,17 +1009,23 @@
           "impressions": 1,
           "position": 49,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 49,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
     "חדר בריחה זכרון": {
-      "best_position": 62,
-      "current_impressions": 1,
-      "current_position": 62,
+      "best_position": 58.5,
+      "current_impressions": 2,
+      "current_position": 58.5,
       "first_position": 62,
       "first_seen": "2026-11-26",
       "history": [
@@ -801,10 +1034,35 @@
           "impressions": 1,
           "position": 62,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 2,
+          "position": 58.5,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
+      "promoted_date": null,
+      "status": "targeting"
+    },
+    "חדר בריחה זכרון יעקב": {
+      "best_position": 48,
+      "current_impressions": 1,
+      "current_position": 48,
+      "first_position": 48,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 48,
+          "run": 9
+        }
+      ],
+      "language": "he",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -820,10 +1078,16 @@
           "impressions": 1,
           "position": 50,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 50,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -839,10 +1103,16 @@
           "impressions": 1,
           "position": 21,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 21,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -858,10 +1128,16 @@
           "impressions": 1,
           "position": 1,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 1,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -892,10 +1168,16 @@
           "impressions": 33,
           "position": 7.545454545454546,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 33,
+          "position": 7.545454545454546,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -917,10 +1199,16 @@
           "impressions": 5,
           "position": 11.6,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 5,
+          "position": 11.6,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -936,10 +1224,16 @@
           "impressions": 1,
           "position": 5,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 5,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -961,12 +1255,37 @@
           "impressions": 3,
           "position": 14.333333333333334,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 3,
+          "position": 14.333333333333334,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
+    },
+    "משחקיה דילן דרור": {
+      "best_position": 7,
+      "current_impressions": 1,
+      "current_position": 7,
+      "first_position": 7,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 7,
+          "run": 9
+        }
+      ],
+      "language": "he",
+      "last_checked": "2026-12-07",
+      "promoted_date": "2026-12-07",
+      "status": "page1"
     },
     "משחקיה חדשה בזכרון יעקב": {
       "best_position": null,
@@ -985,6 +1304,25 @@
       "language": "he",
       "source": "autocomplete_expansion",
       "status": "candidate"
+    },
+    "משחקייה": {
+      "best_position": 9.666666666666666,
+      "current_impressions": 3,
+      "current_position": 9.666666666666666,
+      "first_position": 9.666666666666666,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 3,
+          "position": 9.666666666666666,
+          "run": 9
+        }
+      ],
+      "language": "he",
+      "last_checked": "2026-12-07",
+      "promoted_date": "2026-12-07",
+      "status": "page1"
     },
     "משחקייה לילדים": {
       "best_position": 62,
@@ -1008,6 +1346,25 @@
       ],
       "language": "he",
       "last_checked": "2026-11-26",
+      "promoted_date": null,
+      "status": "targeting"
+    },
+    "משחקיית מדבר מול זכרון": {
+      "best_position": 53,
+      "current_impressions": 1,
+      "current_position": 53,
+      "first_position": 53,
+      "first_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 53,
+          "run": 9
+        }
+      ],
+      "language": "he",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -1042,10 +1399,16 @@
           "impressions": 4,
           "position": 2,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 4,
+          "position": 2,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": "2026-11-26",
       "status": "page1"
     },
@@ -1069,9 +1432,9 @@
       "status": "page1"
     },
     "ערכות לגיל הזהב זכרון וקשר": {
-      "best_position": 56.93333333333333,
-      "current_impressions": 15,
-      "current_position": 56.93333333333333,
+      "best_position": 56.88235294117647,
+      "current_impressions": 17,
+      "current_position": 56.88235294117647,
       "first_position": 56.93333333333333,
       "first_seen": "2026-11-26",
       "history": [
@@ -1080,10 +1443,16 @@
           "impressions": 15,
           "position": 56.93333333333333,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 17,
+          "position": 56.88235294117647,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     },
@@ -1159,13 +1528,19 @@
           "impressions": 1,
           "position": 68,
           "run": 7
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 1,
+          "position": 68,
+          "run": 9
         }
       ],
       "language": "he",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-07",
       "promoted_date": null,
       "status": "targeting"
     }
   },
-  "run_count": 7
+  "run_count": 9
 }
