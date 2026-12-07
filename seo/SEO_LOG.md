@@ -213,7 +213,7 @@ First scheduled weekly run. Real Search Console data (90-day window, via Doppler
 - **Stale sitemap `lastmod`:** every URL still showed 2026-08-09 or 2026-09-08, even though 12 of the 14 pages changed on 2026-11-26 (Runs 2–7). Stale dates give Google less reason to recrawl the edited pages quickly, which matters because the Run 4–7 copy fixes haven't been picked up yet.
 - **English birthday meta description was 253 characters.** Google cuts these off at about 155–160, so the price and booking prompt were never visible in results. It also opened with an awkward sentence ("Planning a kids birthday party Zichron Yaakov families love?").
 
-**Fixes made:** (PR link below)
+**Fixes made:** https://github.com/tpeckerman/rkd-site/pull/30
 - `sitemap.xml`: set each URL's `lastmod` to its real last-changed date from git history (and today for `birthday.html`). This helps Google recrawl the pages edited in Runs 4–7.
 - `birthday.html` meta description rewritten to 155 characters: "Kids birthday party in Zichron Yaakov: a private hour at RKD Arcade with unlimited play, claw machine games and a picnic table. From NIS 450 for 16 guests." It keeps the master-list phrase "kids birthday party Zichron Yaakov", now as a natural sentence, and the starting price now fits inside the visible snippet. This is a technical/readability fix, not an edit for a tracked Search Console query, so no `record_edit()` call was made. (The Hebrew version, 194 characters, was left alone: it targets "מסיבת יום הולדת לילדים", which was edited in Run 4 and needs time to show results first.)
 - `seo/search_console_report.py`: relevance-filter additions (above).
