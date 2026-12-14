@@ -63,6 +63,22 @@
       "pr_link": "https://github.com/tpeckerman/rkd-site/pull/24",
       "query": "מה לעשות עם ילדים בזכרון יעקב",
       "run": 7
+    },
+    {
+      "date": "2026-12-14",
+      "description": "Shortened HE homepage meta description to 148 chars (was 169, truncated) and added 'משחקי וידאו' alongside 'משחקי ארקייד', matching the page body",
+      "page": "he/index.html",
+      "pr_link": "https://github.com/tpeckerman/rkd-site/pull/31",
+      "query": "משחקי וידאו לילדים בזיכרון יעקב",
+      "run": 10
+    },
+    {
+      "date": "2026-12-14",
+      "description": "Shortened HE homepage meta description to 148 chars (was 169, truncated) and added 'משחקי וידאו' alongside 'משחקי ארקייד', matching the page body",
+      "page": "he/index.html",
+      "pr_link": "https://github.com/tpeckerman/rkd-site/pull/31",
+      "query": "משחקי וידאו בזיכרון יעקב",
+      "run": 10
     }
   ],
   "last_updated": "2026-12-14",
@@ -1546,6 +1562,12 @@
       "best_position": 16.666666666666664,
       "current_impressions": 3,
       "current_position": 16.666666666666664,
+      "edits": [
+        {
+          "date": "2026-12-14",
+          "run": 10
+        }
+      ],
       "first_position": 16.666666666666664,
       "first_seen": "2026-12-14",
       "history": [
@@ -1569,6 +1591,10 @@
         {
           "date": "2026-11-26",
           "run": 4
+        },
+        {
+          "date": "2026-12-14",
+          "run": 10
         }
       ],
       "first_position": 14.333333333333334,

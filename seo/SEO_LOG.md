@@ -228,3 +228,38 @@ First scheduled weekly run. Real Search Console data (90-day window, via Doppler
 - "מכונות משחק לאירועים בזיכרון יעקב" (33 impressions, position 7.5, the site's 3rd-highest query): still waiting on the owner to say whether RKD offers arcade machines for off-site events. If yes, a short section on the Group Rates page could turn these impressions into bookings.
 - Escape room / Petah Tikva / Shabbat-hours mismatches: unchanged and not targeted.
 - http vs https homepage split in Search Console: still present (http 566 impressions vs https 368). Keep watching; if http keeps growing, check the GitHub Pages "Enforce HTTPS" setting.
+
+## Run 10 — 2026-12-14
+
+Scheduled weekly run. Used real Search Console data (90-day window, service account loaded from Doppler), so no WebSearch fallback was needed. Keyword expansion last ran in Run 7 (18 days ago), so I ran it this time. It found **0 new candidates**: all 25 autocomplete suggestions were already tracked. Not due again for a few weeks.
+
+**Keyword tracker summary:** 0 promoted / 5 new, not yet page 1 / 18 still targeting / 28 page 1 (87 phrases tracked in total, including candidates). **Nothing was abandoned:** no query has more than 2 edit runs.
+- **First sign that a Run 4 edit is working:** "משחקי וידאו לילדים בזיכרון יעקב" went from 3 to **7 impressions**, and its position improved from 14.3 to **11.4**, just off page 1. This is the first tracked query to pick up new impressions since the Run 4–7 edits.
+- No change for "מסיבת יום הולדת לילדים" (11.6), "air hockey arcade" (13.0), "games and arcades" (14.0), "arcade game near me" / "arcade place near me" (11.0). Their impressions and positions are the same as in Run 7, so there's still no new data to judge them by.
+- Page 1 is holding: "arcade near me" has 56 impressions at position 8.6 (1 click), "מכונות משחק לאירועים בזיכרון יעקב" is at 7.5 with 33 impressions, and "arcade" is at 5.3 with 17.
+- **Relevance-filter gap fixed:** the filter only knew the town spelled "זכרון", but real queries also spell it "זיכרון" (with a yod). Because of this, "משחקי וידאו בזיכרון יעקב" (3 impressions, position 16.7) wasn't tracked at all. I added "זיכרון" and "משחקי וידאו" to `TARGET_QUERIES_SUBSTRINGS`. That query and "משחקי וידאו" (8.0, page 1) are now tracked.
+- New 1-impression queries I'm not targeting yet: "משחקיות בזכרון יעקב" (21.0) is on topic; I'm watching it. "ארלקינו זכרון" (18.0) looks like another business's name. "סקייטפארק זכרון יעקב" (47.0) is a skatepark, a different category. "יום הולדת גיימינג ראשון לציון" (23.0) is a different city, like the Petah Tikva query.
+- "vr" (8 impressions, 9.2) isn't tracked and isn't a target: the site doesn't mention VR anywhere. If RKD does have VR games, that's worth telling the agent.
+
+**Technical audit findings:**
+- All 14 indexed pages (7 EN + 7 HE) still pass: title, meta description, self-referencing canonical, hreflang en/he/x-default, valid JSON-LD, OG tags, sitemap entries, no broken image/CSS/JS references, no image over 300KB. `robots.txt` is fine. No pages are new since Run 9, and no non-SEO commits were made to main.
+- **Homepage meta descriptions were too long:** EN was 200 characters and HE was 169. Google cuts snippets at about 155–160, so on the two highest-traffic pages the end of the snippet was hidden. Fixed (below).
+- Still too long, left for a later run: `group-rates.html` (173), `book.html` (166), `he/birthday.html` (194). I kept to the 1–3 fixes rule. The HE birthday one also targets "מסיבת יום הולדת לילדים", which is still waiting on data from its Run 4 edit.
+- `rkd_bday_flyer.html` / `rkd_jobs_flyer.html` are printable flyers from July. Nothing links to them, they aren't in the sitemap, and they have no `<title>`. They don't show up in Search Console page data, so they cause no harm. I left them as they are.
+
+**Fixes made:** https://github.com/tpeckerman/rkd-site/pull/31
+- `he/index.html` meta description: rewritten from 169 to 148 characters: "מחפשים אטרקציה לילדים בזכרון יעקב? RKD הוא ארקייד רטרו במדרחוב עם משחקי ארקייד ומשחקי וידאו קלאסיים, מכונות כדורים — והמקום למסיבת יום הולדת לילדים." The fix is mainly about length. I also changed "משחקי ארקייד קלאסיים" to "משחקי ארקייד ומשחקי וידאו קלאסיים", the same wording as the page's own intro paragraph. This targets **"משחקי וידאו לילדים בזיכרון יעקב"** (11.4, improving) and **"משחקי וידאו בזיכרון יעקב"** (16.7). Logged with `record_edit()`, so the first query now has 2 edit runs and the second has 1. The exact phrase "מסיבת יום הולדת לילדים" is kept. "למשפחה" was dropped from the description, but it's still in the title.
+- `index.html` meta description: rewritten from 200 to 152 characters: "Fun things to do with kids in Zichron Yaakov: RKD is a retro arcade on the pedestrian mall with classic games, claw machines and kids' birthday parties." This is a readability/truncation fix, not an edit for a tracked query, so no `record_edit()`.
+- `sitemap.xml`: set `lastmod` to 2026-12-14 for both homepages.
+- `seo/search_console_report.py`: relevance-filter additions (above).
+
+**Sheets sync:** OK. 87 phrases and 10 logged changes synced.
+
+**Still open / needs owner action:** (no change since Run 9. Nothing has been confirmed as resolved.)
+- **Top priority: get RKD listed by name on visit-zichronyaakov.co.il, TripAdvisor, karamel.co.il and easy.co.il.** This is the main thing holding back "אטרקציות לילדים בזכרון" (still position ~54).
+- **Reviews:** RKD had 15 Google reviews at last check. Start a review drive (QR code at the venue, WhatsApp follow-up after birthday parties).
+- Business Profile typo: "כף" should be "כיף".
+- "מכונות משחק לאירועים בזיכרון יעקב" (33 impressions, 7.5): does RKD rent arcade machines for off-site events? If so, a short Group Rates section could turn these impressions into bookings.
+- New question: does RKD have any VR games? ("vr", 8 impressions.)
+- http vs https homepage split is growing (http 632 impressions vs https 395, up from 566 / 368). Check that "Enforce HTTPS" is on in the GitHub Pages settings.
+- Escape room / Petah Tikva / Rishon LeZion / Shabbat mismatches: not targeted.
