@@ -263,3 +263,34 @@ Scheduled weekly run. Used real Search Console data (90-day window, service acco
 - New question: does RKD have any VR games? ("vr", 8 impressions.)
 - http vs https homepage split is growing (http 632 impressions vs https 395, up from 566 / 368). Check that "Enforce HTTPS" is on in the GitHub Pages settings.
 - Escape room / Petah Tikva / Rishon LeZion / Shabbat mismatches: not targeted.
+
+## Run 11 — 2026-12-21
+
+Scheduled weekly run. Used real Search Console data (90-day window, service account loaded from Doppler), so no WebSearch fallback was needed. Keyword expansion ran last week (Run 10, 0 new candidates), so I skipped it. It's due again around Run 13.
+
+**Keyword tracker summary:** 0 promoted / 5 new, not yet page 1 / 23 still targeting / 30 page 1 (95 phrases tracked in total, including candidates). **Nothing was abandoned:** the most-edited query has 2 edit runs.
+- **The two "video games" queries edited in Run 10 slipped:** "משחקי וידאו לילדים בזיכרון יעקב" has 15 impressions (up from 7) but its position dropped from 11.4 to **16.7**. "משחקי וידאו בזיכרון יעקב" has 11 impressions (up from 3) and dropped from 16.7 to **31.4**. More impressions at lower positions usually means Google is testing the page for more variations of the search, not that the edit hurt. The Run 10 edit is one week old and the figure is a 90-day average, so it's too early to judge. I made no new edits for these queries. Check again next run.
+- **"מכונות משחק לאירועים בזיכרון יעקב" is at the edge of page 1:** position 7.5 → **10.3**, with 37 impressions. It's still the site's 3rd-biggest query. Run 2's question about what this query means is still unanswered, so I made no edits (see Still open).
+- Holding on page 1: "arcade near me" (57 impressions, 8.7), "arcade" (17, 5.3), "arcade machine" (5, 8.8), "סנוקר זכרון יעקב" (4, 2.0).
+- New, not targeted yet: "arcade places" (3 impressions, 11.7) is close to page 1 but has too little data to edit for. Watch it. "משחקיה לילדים בזיכרון יעקב" (29.0) and "משחקים לילדים" (16.0) have 1 impression each. "משחקיה מדבר מול זכרון" and "מדבר זכרון יעקב" (47.0) are the competing Bamidbar play center's name, so they aren't targets.
+
+**Technical audit findings:**
+- All 14 indexed pages (7 EN + 7 HE) still pass: title, meta description, self-referencing canonical, hreflang en/he/x-default, valid JSON-LD, 7 OG tags each, every OG image file exists, sitemap entries, no broken image/CSS/JS references, no image over 300KB. `robots.txt` is fine. No new pages and no non-SEO commits since Run 10.
+- The three meta descriptions still too long after Run 10 (`he/birthday.html` 194, `group-rates.html` 173, `book.html` 166) are now fixed (below). Every page's meta description is now 155 characters or less.
+
+**Fixes made:** https://github.com/tpeckerman/rkd-site/pull/32
+- `he/birthday.html` meta description: rewritten from 194 to 153 characters: "מסיבת יום הולדת לילדים בזכרון יעקב: שעה פרטית ב-RKD ארקייד עם משחק ללא הגבלה, 60 משחקי מכונת כדורים ושולחן פיקניק. מ-450 ₪ עד 16 משתתפים. הזמינו אונליין." It now opens with the exact query instead of a question. The page's real package details (1 private hour, 60 claw-machine games, NIS 450 for up to 16 people) and the booking prompt now fit in the visible snippet. This page has 112 impressions at average position 11.4, so it is just off page 1. Targets **"מסיבת יום הולדת לילדים"** (11.6). Logged with `record_edit()`: the query now has 2 edit runs (Runs 4 and 11).
+- `group-rates.html` meta description: rewritten from 173 to 153 characters. The filler ending "and non-stop fun" was cut so the snippet ends on what's offered. This is a truncation fix, not an edit for a tracked query, so no `record_edit()`.
+- `book.html` meta description: rewritten from 166 to 148 characters ("Book a kids birthday party at RKD Arcade in Zichron Yaakov online: ..."). This is a truncation fix, so no `record_edit()`.
+- `sitemap.xml`: set `lastmod` to 2026-12-21 for the three edited pages.
+
+**Sheets sync:** OK. 95 phrases and 11 logged changes synced.
+
+**Still open / needs owner action:** (no change since Run 10. Nothing has been confirmed as resolved.)
+- **Top priority: get RKD listed by name on visit-zichronyaakov.co.il, TripAdvisor, karamel.co.il and easy.co.il.** This is the main thing holding back "אטרקציות לילדים בזכרון" (still at position ~54).
+- **Reviews:** RKD had 15 Google reviews at last check. Start a review drive (QR code at the venue, WhatsApp follow-up after birthday parties).
+- Business Profile typo: "כף" should be "כיף".
+- **More urgent now:** "מכונות משחק לאירועים בזיכרון יעקב" (37 impressions) has slipped to position 10.3, right at the edge of page 1. Does RKD rent arcade machines for off-site events? If so, a short Group Rates section could keep it on page 1 and turn these impressions into bookings.
+- Does RKD have any VR games? ("vr", 8 impressions, 9.2.)
+- The http vs https homepage split keeps growing: http has 650 impressions and https has 405 (up from 632 / 395). Check that "Enforce HTTPS" is on in the GitHub Pages settings.
+- Escape room / Petah Tikva / Rishon LeZion / Shabbat / skatepark mismatches: not targeted.
