@@ -294,3 +294,40 @@ Scheduled weekly run. Used real Search Console data (90-day window, service acco
 - Does RKD have any VR games? ("vr", 8 impressions, 9.2.)
 - The http vs https homepage split keeps growing: http has 650 impressions and https has 405 (up from 632 / 395). Check that "Enforce HTTPS" is on in the GitHub Pages settings.
 - Escape room / Petah Tikva / Rishon LeZion / Shabbat / skatepark mismatches: not targeted.
+
+## Run 12 — 2026-12-28
+
+Scheduled weekly run. Used real Search Console data (90-day window, service account loaded from Doppler), so no WebSearch fallback was needed. Keyword expansion also ran, one week before it was due (I called the script with `--help`, which it ignores). It found 1 new suggestion, "עוגות יום הולדת בזכרון יעקב" (birthday cakes), which isn't something the site offers. I removed it from the tracker and added "עוגות" to the script's off-topic list. Not due again for a few weeks.
+
+**Keyword tracker summary:** 0 promoted / 16 new, not yet page 1 / 28 still targeting / 34 page 1 (117 phrases tracked in total, including candidates). **Nothing was abandoned:** the most-edited query has 2 edit runs.
+- **"משחקייה"-type searches (play center) are growing:** "משחקיות בזכרון יעקב" went from 2 to 6 impressions (position 27.0 → 22.7) and "משחקיה לילדים בזיכרון יעקב" from 1 to 3 (29.0 → 18.3). "משחקיה זכרון יעקב" (27.0) and "משחקייה זכרון יעקב" (11.0) are new. They all land on the Hebrew homepage. Targeted this run.
+- **"arcade game places"** is new, with 12 impressions at position 10.9, just off page 1. Targeted this run.
+- **"משחקי וידאו לילדים בזיכרון יעקב"**: 24 impressions (up from 15), position 16.7 → 18.6. Split by page, `he/birthday.html` averages 12.0 and the Hebrew homepage 22.8. "משחקי וידאו בזיכרון יעקב" is at 29.9 (was 31.4). The first query has been edited twice, the second once. No edits this run, so the Run 10 change can still be judged.
+- **"מכונות משחק לאירועים בזיכרון יעקב"** (39 impressions) is at 10.46, which only just counts as page 1. Split by page, the homepage (the http address) averages 4.6 over 29 impressions, while `he/birthday.html` averages 20.7 over 9. So the falling average comes at least partly from a second page also appearing lower down, and doesn't by itself show the homepage slipping.
+- "arcade near me" is drifting: 7.8 (Run 7) → 8.7 (Run 11) → 9.2, 56 impressions. Still page 1; watch it.
+- "מסיבת יום הולדת לילדים" (11.6, 5 impressions) and "air hockey arcade" (13.0, 2 impressions) still have no new data.
+- Not targets: seven new queries appear to be for the competing play center Midbar / "מדבר מול זכרון", and "משחקייה ארלוזורוב" looks like a play center elsewhere.
+- **Relevance-filter gap fixed:** added "משחקיות", "משחקיית" and "hockey". Five more real queries are now tracked, including "air hockey near me" (1.0) and "משחקיות" (1.0), with 1 impression each.
+
+**Technical audit findings:**
+- All 14 indexed pages (7 EN + 7 HE) still pass: title, meta description (155 characters or less), self-referencing canonical, hreflang en/he/x-default, valid JSON-LD, 7 OG tags each, sitemap entries, no broken image/CSS/JS references, no image over 300KB. `robots.txt` is fine. No new pages.
+- **Out-of-date page, missed by earlier runs:** `air-hockey.html` and `he/air-hockey.html` still advertise the July 23 tournament and take sign-ups. The page was added on 2026-07-20, so that date appears to be five months past. The meta descriptions also say "July 23 ... sign up now", and both Tournaments pages link to it under "View Tournament & Sign Up". Not changed, because only the owner knows whether it was held, moved or will be repeated.
+- **http vs https, checked:** `http://rkdzichron.com/` returns a 301 redirect to https, so the redirect works and there's no setting to change. Google is still showing the old http address for the homepage (649 impressions, vs 425 for https).
+
+**Fixes made:** https://github.com/tpeckerman/rkd-site/pull/33
+- `he/index.html` homepage tagline: "הארקייד הרטרו שלכם בלב זכרון יעקב" → "משחקיית ארקייד רטרו בלב זכרון יעקב". It tells Hebrew readers what kind of place this is; until now "משחקייה" only appeared in the About paragraph. Targets **"משחקיות בזכרון יעקב"** and **"משחקיה לילדים בזיכרון יעקב"** (first logged edit for each).
+- `index.html` homepage tagline: "classic games, claw machines & non-stop fun" → "the place for classic arcade games, claw machines & non-stop fun". Targets **"arcade game places"** (first logged edit).
+- `sitemap.xml`: set `lastmod` to 2026-12-28 for both homepages.
+- `seo/search_console_report.py`, `seo/keyword_expansion.py`, `seo/AGENT_PLAYBOOK.md`: filter additions and new master-list phrases (above).
+
+**Sheets sync:** OK. 117 phrases and 14 logged changes synced.
+
+**Still open / needs owner action:**
+- **New: the air hockey tournament page.** Is there a new date, or should the page be changed to "past event, get notified about the next one"?
+- **Top priority for rankings (unchanged): get RKD listed by name on visit-zichronyaakov.co.il, TripAdvisor, karamel.co.il and easy.co.il.** "אטרקציות לילדים בזכרון" is still at position 54.
+- **Reviews:** RKD had 15 Google reviews at last check (2026-11-26). Start a review drive (QR code at the venue, WhatsApp follow-up after birthday parties).
+- Business Profile typo: "כף" should be "כיף" (not known to be fixed).
+- "מכונות משחק לאירועים בזיכרון יעקב" (39 impressions): does RKD rent arcade machines for off-site events?
+- Does RKD have any VR games? ("vr", 4 impressions, 7.8.)
+- Optional: in Search Console, use URL Inspection on `https://rkdzichron.com/` and choose "Request indexing", which may help Google move off the http address. This replaces the earlier "Enforce HTTPS" item, now resolved.
+- Escape room / Petah Tikva / Rishon LeZion / Shabbat / skatepark mismatches: not targeted.
