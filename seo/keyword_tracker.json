@@ -87,6 +87,30 @@
       "pr_link": "https://github.com/tpeckerman/rkd-site/pull/32",
       "query": "מסיבת יום הולדת לילדים",
       "run": 11
+    },
+    {
+      "date": "2026-12-28",
+      "description": "Homepage tagline (HE) reworded to open with 'משחקיית ארקייד רטרו בלב זכרון יעקב' (was 'הארקייד הרטרו שלכם')",
+      "page": "he/index.html",
+      "pr_link": "https://github.com/tpeckerman/rkd-site/pull/33",
+      "query": "משחקיות בזכרון יעקב",
+      "run": 12
+    },
+    {
+      "date": "2026-12-28",
+      "description": "Homepage tagline (HE) reworded to open with 'משחקיית ארקייד רטרו בלב זכרון יעקב' (was 'הארקייד הרטרו שלכם')",
+      "page": "he/index.html",
+      "pr_link": "https://github.com/tpeckerman/rkd-site/pull/33",
+      "query": "משחקיה לילדים בזיכרון יעקב",
+      "run": 12
+    },
+    {
+      "date": "2026-12-28",
+      "description": "Homepage tagline (EN) reworded: 'the place for classic arcade games' (was 'classic games')",
+      "page": "index.html",
+      "pr_link": "https://github.com/tpeckerman/rkd-site/pull/33",
+      "query": "arcade game places",
+      "run": 12
     }
   ],
   "last_updated": "2026-12-28",
@@ -380,6 +404,12 @@
       "best_position": 10.916666666666666,
       "current_impressions": 12,
       "current_position": 10.916666666666666,
+      "edits": [
+        {
+          "date": "2026-12-28",
+          "run": 12
+        }
+      ],
       "first_position": 10.916666666666666,
       "first_seen": "2026-12-28",
       "history": [
@@ -2576,6 +2606,12 @@
       "best_position": 18.333333333333332,
       "current_impressions": 3,
       "current_position": 18.333333333333332,
+      "edits": [
+        {
+          "date": "2026-12-28",
+          "run": 12
+        }
+      ],
       "first_position": 29,
       "first_seen": "2026-12-21",
       "history": [
@@ -2704,6 +2740,12 @@
       "best_position": 21,
       "current_impressions": 6,
       "current_position": 22.666666666666668,
+      "edits": [
+        {
+          "date": "2026-12-28",
+          "run": 12
+        }
+      ],
       "first_position": 21,
       "first_seen": "2026-12-14",
       "history": [
