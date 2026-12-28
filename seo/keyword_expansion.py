@@ -63,6 +63,7 @@ ROOT_PHRASES = {
 OFF_TOPIC_SUBSTRINGS = [
     "מלון", "מסעדה", "יקב", "ספא", "צימר", "weather", "hotel", "restaurant",
     "winery", "wine", "spa",
+    "עוגות",  # added Run 12: birthday cakes, not something RKD sells
 ]
 
 

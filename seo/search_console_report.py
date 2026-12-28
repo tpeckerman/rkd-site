@@ -54,6 +54,7 @@ TARGET_QUERIES_SUBSTRINGS = [
     "אטרקציות", "פעילויות", "ילדים", "משפחה", "יום הולדת", "ארקייד", "מכונות משחק", "zichron", "זכרון",
     "משחקייה", "משחקיה", "entertainment",  # added Run 9: real queries "משחקייה" (3 impr, pos 9.7) and "entertainment near me" were untracked
     "זיכרון", "משחקי וידאו",  # added Run 10: "זיכרון" (with yod) is a common spelling of the town the filter missed — "משחקי וידאו בזיכרון יעקב" (3 impr, pos 16.7) was untracked
+    "משחקיות", "משחקיית", "hockey",  # added Run 12: other forms of "משחקייה" and "air hockey near me" were untracked
 ]
 # This is a RELEVANCE FILTER, not a closed list: any real query containing one
 # of these substrings is "on topic" for the business and gets tracked, whether

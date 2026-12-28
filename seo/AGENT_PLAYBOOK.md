@@ -62,6 +62,7 @@ introduces a new relevant word the filter doesn't already catch.
 | arcade Zichron Yaakov | ✅ on page |
 | arcade near me | ✅ page 1 |
 | air hockey arcade | ✅ on page |
+| arcade game places | still targeting (position ~11, Run 12) |
 | zichron yaakov events | candidate |
 
 **Hebrew:**
@@ -80,6 +81,7 @@ introduces a new relevant word the filter doesn't already catch.
 | פעילויות בזכרון יעקב והסביבה | candidate |
 | פעילויות גיבוש בזכרון יעקב | ✅ on page |
 | משחקייה / משחקייה לילדים בזכרון יעקב | ✅ on page |
+| משחקיות בזכרון יעקב / משחקיה לילדים בזיכרון יעקב | still targeting (position ~18–23, Run 12) |
 | מסיבת יום הולדת לילדים בזכרון יעקב | ✅ on page, singular form matches real query |
 | ארקייד בזכרון יעקב | ✅ on page |
 | מכונות משחק לאירועים בזכרון יעקב | page 1, but intent unconfirmed (see Run 2) |
